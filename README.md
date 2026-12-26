@@ -1,2 +1,5 @@
 # Project-2-Varshini-Hardhageri-Burijinti
 Developed a machine learning project using the K-Nearest Neighbors (KNN) algorithm to classify iris flowers into three species based on their measurements. Implemented using Python and Scikit-learn, with model evaluation to measure prediction accuracy.
+
+
+I developed a Machine Learning project titled **Iris Flower Classification Using K-Nearest Neighbors (KNN)** to classify iris flowers into three species: Setosa, Versicolor, and Virginica. The project uses the Iris dataset, which contains 150 samples with four features: sepal length, sepal width, petal length, and petal width. Using Python and the Scikit-learn library, I performed data preprocessing, split the dataset into training and testing sets, and applied feature scaling using StandardScaler. I then trained a KNN classification model with K=5 to predict flower species. The model was evaluated using accuracy, a confusion matrix, precision, recall, and F1-score, achieving **93.33% accuracy**. The project also demonstrates predicting the species of a new flower based on its measurements.
